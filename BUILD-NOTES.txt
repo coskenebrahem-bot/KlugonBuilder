@@ -1,0 +1,10 @@
+Klugon Builder 1.2.0 - source project
+
+This archive contains the project files generated from the supplied #(1).txt.
+A malformed Gson TypeToken generic declaration was corrected and settings.gradle
+was added so Gradle can resolve Fabric Loom from Fabric's Maven repository.
+
+The .jar has NOT been built or verified. A successful build still requires a
+network-connected Gradle environment and compatible Minecraft/Fabric dependency
+versions. Run `gradle build` (or `./gradlew build` after adding a valid wrapper)
+from this directory, then check build/libs/.
